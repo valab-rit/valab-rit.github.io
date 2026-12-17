@@ -34,5 +34,29 @@ layout: page
         {% endfor %}
       </div>
     {% endif %}
+
+    {% if page.alumni and page.alumni.size > 0 %}
+      <hr>
+      <h2>Alumni</h2>
+      <ul class="alumni-list list-unstyled">
+        {% for person in page.alumni %}
+          <li class="mb-3">
+            {% if person.url %}
+              <a href="{{ person.url }}" target="_blank"><b>{{ person.name }}</b></a>
+            {% else %}
+              <b>{{ person.name }}</b>
+            {% endif %}
+            {% if person.role or person.years %}
+              <br>
+              {{ person.role }}{% if person.role and person.years %}, {% endif %}{{ person.years }}
+            {% endif %}
+            {% if person.now %}
+              <br>
+              <em>Now: {{ person.now }}</em>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
   </article>
 </div>

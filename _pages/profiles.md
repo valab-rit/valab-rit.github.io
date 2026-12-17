@@ -31,17 +31,18 @@ profiles:
       <p>Nitin Negi,</p>
       <p>PhD student</p>
   - align: left
-    image: placeholder_prof_pic.png
-    content: about_Meg.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p>Meg Borek,</p>
-      <p>PhD student (rotation)</p>	  
-  - align: left
     image: prof_pic_jacob.png
     content: about_Jacob.md
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>Jacob Murray,</p>
       <p>Undergraduate research assistant</p>
+
+alumni:
+  # only name is required; role, years, now (current position) and url are optional
+  - name: Meg Borek
+    role: Rotating PhD student
+	years: Fall 2026
+    now: Cambridge University
+    url: https://www.meganborek.com/
 ---
