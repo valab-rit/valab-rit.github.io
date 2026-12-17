@@ -42,7 +42,7 @@ alumni:
   # only name is required; role, years, now (current position) and url are optional
   - name: Meg Borek
     role: Rotating PhD student
-	years: Fall 2026
+    years: Fall 2026
     now: Cambridge University
     url: https://www.meganborek.com/
 ---
