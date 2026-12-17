@@ -31,6 +31,13 @@ profiles:
       <p>Nitin Negi,</p>
       <p>PhD student</p>
   - align: left
+    image: prof_pic_Triya.jpg
+    content: about_Triya.md
+    image_circular: false # crops the image to make it circular
+    more_info: >
+      <p>Triya Belani,</p>
+      <p>PhD student</p>	  
+  - align: left
     image: prof_pic_jacob.png
     content: about_Jacob.md
     image_circular: false # crops the image to make it circular
